@@ -1,0 +1,10 @@
+[
+  "test_kiem_tra_the.py::test_chua_dong",
+  "test_kiem_tra_the.py::test_dau_nho_hon_khong_phai_the",
+  "test_kiem_tra_the.py::test_hop_le",
+  "test_kiem_tra_the.py::test_khong_co_the_mo",
+  "test_kiem_tra_the.py::test_khong_khop",
+  "test_kiem_tra_the.py::test_khong_phan_biet_hoa_thuong",
+  "test_kiem_tra_the.py::test_mo_ta_dai",
+  "test_kiem_tra_the.py::test_thong_bao"
+]
